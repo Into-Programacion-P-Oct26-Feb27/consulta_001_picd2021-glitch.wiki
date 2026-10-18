@@ -5,7 +5,7 @@
 # Desarrollo
 **¿Qué es la virtualización en informática?**
 
-La virtualización es una tecnología que permite crear versiones virtuales de recursos físicos como servidores sistemas operativos, almacenamiento, etc
+La virtualización es una tecnología que permite crear versiones virtuales de recursos físicos como servidores sistemas operativos, almacenamiento, etc.
 
 Funciona dividiendo los recursos como procesador y ram en múltiples máquinas virtuales, cada máquina funciona de manera independiente y puede ejecutar su propio sistema operativo o programas como si fuera un equipo físico separado. 
 
